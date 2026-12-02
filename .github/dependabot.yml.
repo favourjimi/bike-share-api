@@ -1,0 +1,2 @@
+version 2 with two update entries, one for ecosystem pip and one for github-actions, each with directory / and schedule interval weekly
+Dependabot opens PRs to update dependencies automatically.
