@@ -3,7 +3,7 @@ RATE_PER_MINUTES = 0.25
 DAILY_CAP = 15.00
 
 
-def calulate_fee(minutes):
+def calculate_fee(minutes):
  if minutes < 0:
    raise ValueError('minutes cannot be negative') 
  billable = minutes - FREE_MINUTES
