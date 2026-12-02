@@ -2,10 +2,11 @@ FREE_MINUTES = 5
 RATE_PER_MINUTES = 0.25
 DAILY_CAP = 15.00
 
-if minutes < 0:
-  raise ValueError('minutes cannot be negative')
+
 def calulate_fee(minutes):
-  billable = minutes - FREE_MINUTES
-  if billable <= 0:
+ if minutes < 0:
+   raise ValueError('minutes cannot be negative') 
+ billable = minutes - FREE_MINUTES
+ if billable <= 0:
     return 0.0
-  return min(round(billable * RATE_PER_MINUTE, 2), DAILY_CAP)
+ return min(round(billable * RATE_PER_MINUTE, 2), DAILY_CAP)
